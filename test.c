@@ -1,6 +1,6 @@
 #include<stdio.h>
     int main(void){
 
-        printf("abb");
+        printf("abbcccdd");
         return 0;
     }
